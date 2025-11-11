@@ -1,0 +1,20 @@
+voice:
+  language: "es-ES"
+  timeout: 5
+  phrase_time_limit: 10
+  energy_threshold: 300
+
+tts:
+  engine: "pyttsx3"  # gtts, pyttsx3, or both
+  language: "es"
+  rate: 150
+  fallback_engine: "pyttsx3"
+
+chatbot:
+  responses_file: "config/commands.json"
+  use_ai: true
+  ai_provider: "local"  # local, huggingface, openai
+
+logging:
+  level: "INFO"
+  file: "logs/chatbot.log"

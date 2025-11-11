@@ -1,0 +1,23 @@
+{
+  "greetings": {
+    "patterns": ["hola", "buenos días", "hey", "hi"],
+    "responses": [
+      "¡Hola! ¿En qué puedo ayudarte?",
+      "¡Buenos días! Estoy aquí para ayudarte",
+      "¡Hola! ¿Cómo estás?"
+    ]
+  },
+  "farewells": {
+    "patterns": ["adiós", "chao", "hasta luego", "nos vemos"],
+    "responses": [
+      "¡Hasta luego! Fue un gusto hablar contigo",
+      "¡Chao! Que tengas un buen día",
+      "Nos vemos pronto"
+    ]
+  },
+  "time": {
+    "patterns": ["qué hora es", "hora actual", "dime la hora"],
+    "responses": ["Son las {time}"],
+    "function": "get_current_time"
+  }
+}
