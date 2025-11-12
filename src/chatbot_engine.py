@@ -75,7 +75,8 @@ class ChatbotEngine:
             "Interesante, ¿puedes contarme más?",
             "No estoy seguro de entender, ¿puedes reformular?",
             "Eso suena fascinante",
-            "Voy a necesitar más información sobre eso"
+            "Voy a necesitar más información sobre eso",
+            "Puedes describirlo"
         ]
         
         return random.choice(default_responses)
